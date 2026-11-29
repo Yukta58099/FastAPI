@@ -1,0 +1,74 @@
+1.What was the Burberry project?
+
+2	What was the purpose of the Order Management System?
+
+3	What exactly was your role in the project?
+
+4.What technologies did you use?
+Python, FastAPI, SQL, relational database, Swagger UI and Postman.
+
+5.Explain the architecture of your project.
+In our project, we followed a basic client-server architecture.
+The frontend sends requests to the backend through REST APIs. The backend is developed using Python and FastAPI.
+When a request comes in, FastAPI validates the input and executes the required business logic. Based on the operation, we execute SQL queries to interact with the relational database.
+The database returns the required data, and the backend sends an appropriate response back to the frontend in JSON format.
+
+6. What kind of APIs did you develop?
+GET APIs to retrieve order details, POST APIs to create orders and PUT APIs to update order information.
+
+7.Explain one POST API with code/Explain one API you created.
+A POST API is used to insert new records into the database.
+For example, in an order management system, when a new order is created, the frontend sends order details to the backend.
+FastAPI receives the request, validates the data, and then executes an INSERT query to save the order details in the database. Once the record is inserted successfully, the API returns a success response.
+
+8.How did you connect Python with the database?
+I used a database connection in Python and executed SQL queries through a cursor to perform database operations.
+
+9.Explain request validation/How did you implement request validation?.
+Request validation means checking whether the data received from the client is in the correct format before processing it.
+In FastAPI, I used Pydantic models to define the expected request structure and data types.
+For example, if an API expects an order ID as an integer but receives a string, FastAPI automatically validates the request and returns a validation error if the data is invalid.
+This helps prevent incorrect data from entering the application.
+
+10.Explain exception handling/How did you handle exceptions?.
+I used exception handling to manage unexpected errors during API execution.
+In FastAPI, I used HTTPException to return appropriate HTTP status codes and error messages.
+For example, if a user requests an order that does not exist in the database, the API can return a 404 Not Found response instead of failing unexpectedly.
+I also used try-except blocks to handle database-related errors and ensure that database connections and cursors were properly closed.
+
+11.Explain one technical issue you faced and how you fixed it.
+
+
+
+
+
+
+12.Explain database connectivity.
+I connected the FastAPI application with a relational database using a Python database driver.
+First, I established a database connection by providing the database credentials, such as hostname, username, password and database name.
+After establishing the connection, I created a cursor to execute SQL queries. Using the cursor, I performed operations like SELECT, INSERT and UPDATE.
+For INSERT and UPDATE operations, I used commit to save the changes permanently in the database.
+
+13.4. How did you test APIs?
+I used Swagger UI and Postman to pass request data, check response status codes and verify the returned data.
+
+14.	How did you perform CRUD operations?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What exactly did you develop using FastAPI?
+
+
+
+Explain one API you created.
