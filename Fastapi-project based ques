@@ -21,8 +21,7 @@ A POST API is used to insert new records into the database.
 For example, in an order management system, when a new order is created, the frontend sends order details to the backend.
 FastAPI receives the request, validates the data, and then executes an INSERT query to save the order details in the database. Once the record is inserted successfully, the API returns a success response.
 
-8.How did you connect Python with the database?
-I used a database connection in Python and executed SQL queries through a cursor to perform database operations.
+
 
 9.Explain request validation/How did you implement request validation?.
 Request validation means checking whether the data received from the client is in the correct format before processing it.
@@ -36,23 +35,42 @@ In FastAPI, I used HTTPException to return appropriate HTTP status codes and err
 For example, if a user requests an order that does not exist in the database, the API can return a 404 Not Found response instead of failing unexpectedly.
 I also used try-except blocks to handle database-related errors and ensure that database connections and cursors were properly closed.
 
-11.Explain one technical issue you faced and how you fixed it.
 
 
 
 
 
 
-12.Explain database connectivity.
+
+11.Explain database connectivity.
 I connected the FastAPI application with a relational database using a Python database driver.
 First, I established a database connection by providing the database credentials, such as hostname, username, password and database name.
 After establishing the connection, I created a cursor to execute SQL queries. Using the cursor, I performed operations like SELECT, INSERT and UPDATE.
 For INSERT and UPDATE operations, I used commit to save the changes permanently in the database.
 
-13.4. How did you test APIs?
+12.4. How did you test APIs?
 I used Swagger UI and Postman to pass request data, check response status codes and verify the returned data.
 
-14.	How did you perform CRUD operations?
+
+13.How did FastAPI help in the project?
+FastAPI provided automatic Swagger documentation, request validation through Pydantic, and high performance for API development.
+
+
+I worked on the Hartford project where I provided support for REST APIs developed using Python and FastAPI. 
+My responsibilities included resolving backend issues, refactoring code, adding logging and documentation, writing SQL queries, 
+performing API testing, and working on Jira tickets to investigate and fix application issues.
+
+Refactoring means improving code quality without changing business functionality.
+Removing duplicate code
+Renaming variables
+Splitting large functions
+Improving readability
+
+code with exception
+
+decorator with eg
+
+dependency injection with code
 
 
 
@@ -67,8 +85,5 @@ I used Swagger UI and Postman to pass request data, check response status codes 
 
 
 
-What exactly did you develop using FastAPI?
 
 
-
-Explain one API you created.
