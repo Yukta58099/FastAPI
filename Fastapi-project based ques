@@ -36,12 +36,6 @@ For example, if a user requests an order that does not exist in the database, th
 I also used try-except blocks to handle database-related errors and ensure that database connections and cursors were properly closed.
 
 
-
-
-
-
-
-
 11.Explain database connectivity.
 I connected the FastAPI application with a relational database using a Python database driver.
 First, I established a database connection by providing the database credentials, such as hostname, username, password and database name.
@@ -56,6 +50,8 @@ I used Swagger UI and Postman to pass request data, check response status codes 
 FastAPI provided automatic Swagger documentation, request validation through Pydantic, and high performance for API development.
 
 
+
+Hardford project-
 I worked on the Hartford project where I provided support for REST APIs developed using Python and FastAPI. 
 My responsibilities included resolving backend issues, refactoring code, adding logging and documentation, writing SQL queries, 
 performing API testing, and working on Jira tickets to investigate and fix application issues.
@@ -66,9 +62,7 @@ Renaming variables
 Splitting large functions
 Improving readability
 
-code with exception
 
-decorator with eg
 
 
 
